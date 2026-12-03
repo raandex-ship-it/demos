@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Casa da Pizza | Pizzaria no Jereissati, Maracanaú</title>
+<meta name="description" content="La Casa da Pizza: pizzas tradicionais e premium, combos, calzones, esfihas e pastéis no Jereissati, Maracanaú. Abre às 18h. Peça pelo WhatsApp (85) 98817-2153.">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"La Casa da Pizza","servesCuisine":["Pizza","Esfiha","Pastel"],
+"address":{"@type":"PostalAddress","streetAddress":"Av. Elian de Aguiar Mendes, 258 - Jereissati, Setor E","addressLocality":"Maracanaú","addressRegion":"CE","postalCode":"61901-270","addressCountry":"BR"},
+"telephone":"+55 85 98817-2153","priceRange":"R$ 40–60",
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"167"}}
+</script>
+<style>
+:root{
+  --bg:#0e0d0c; --bg2:#181614; --yel:#ffc928; --ora:#f26a1b; --ora-d:#c44d0c; --cream:#f3e6cc;
+  --white:#fffaf0; --muted:#a9a093; --line:#2c2824;
+  --big:Anton,Impact,sans-serif; --body:Barlow,system-ui,sans-serif; --hand:Caveat,cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+html,body{overflow-x:clip}
+body{font:400 17px/1.5 var(--body);color:var(--white);background:var(--bg)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+
+/* logo */
+.logo{display:inline-flex;flex-direction:column;align-items:flex-start;transform:rotate(-6deg);text-decoration:none;position:relative;line-height:.9}
+.logo .la{font:400 1.1rem/1 var(--big);letter-spacing:.04em;color:var(--white)}
+.logo .pz{font:400 1.35rem/1 var(--big);background:var(--ora);color:var(--white);padding:3px 10px 2px;margin-top:3px;letter-spacing:.06em;box-shadow:3px 3px 0 var(--yel)}
+.logo svg{position:absolute;right:-30px;top:-6px;width:28px;height:34px}
+
+header{position:sticky;top:0;z-index:30;background:rgba(14,13,12,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:700 1rem var(--body);text-decoration:none;border-radius:12px;padding:14px 22px;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn svg{width:21px;height:21px;flex:none}
+.btn-yel{background:var(--yel);color:var(--bg)}
+.btn-line{border:2px solid var(--white);color:var(--white)}
+header .btn{padding:10px 16px;font-size:.92rem}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:34px 0 50px}
+.hero .fundo{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;pointer-events:none;user-select:none}
+.hero .fundo span{font:400 clamp(7rem,34vw,19rem)/.82 var(--big);color:transparent;-webkit-text-stroke:2px rgba(255,201,40,.22);letter-spacing:.01em}
+.hero .fundo span:nth-child(2){color:rgba(255,201,40,.08)}
+.hero .grade{position:relative;display:grid;gap:26px;align-items:center}
+.hero .logo{transform:rotate(-6deg) scale(1.9);transform-origin:left top;margin:14px 0 70px 4px}
+.hero h1{font:400 clamp(2.4rem,9vw,4.3rem)/1 var(--big);text-transform:uppercase;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p.sub{color:#d9d0c2;max-width:34ch;margin:14px 0 22px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+.nota{display:flex;align-items:center;gap:8px;margin-top:20px;font-weight:700}
+.nota .estrelas{color:var(--yel);letter-spacing:2px}
+.nota small{color:var(--muted);font-weight:500}
+.tela{position:relative;justify-self:center;width:min(100%,340px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;border:3px solid var(--yel);box-shadow:10px 10px 0 var(--ora)}
+.rabisco{position:absolute;font:700 1.55rem/1.05 var(--hand);color:var(--yel);transform:rotate(-8deg)}
+.rabisco svg{display:block;stroke:var(--yel);fill:none;stroke-width:2.4;stroke-linecap:round}
+.hero .rabisco{left:-6px;bottom:-62px;width:190px}
+.hero .rabisco svg{width:70px;height:56px;margin:4px 0 0 110px;transform:rotate(-20deg)}
+@media (min-width:900px){
+  .hero{padding:70px 0 90px}
+  .hero .grade{grid-template-columns:1.1fr .9fr}
+  .tela{width:360px}
+  .hero .rabisco{left:-200px;bottom:120px}
+  .hero .rabisco svg{margin-left:120px;transform:rotate(-70deg)}
+}
+
+/* faixa */
+.faixa{background:var(--ora);color:var(--white);overflow:hidden;border-block:3px solid var(--bg)}
+.faixa .trilho{display:flex;width:max-content;animation:corre 26s linear infinite}
+.faixa span{font:400 1.2rem/1 var(--big);letter-spacing:.06em;text-transform:uppercase;padding:13px 0;white-space:nowrap}
+.faixa span::after{content:"✦";color:var(--yel);margin:0 22px}
+@keyframes corre{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.faixa .trilho{animation:none}}
+
+/* títulos */
+.tit{font:400 clamp(2.6rem,9vw,4.6rem)/.95 var(--big);text-transform:uppercase}
+.tit em{font-style:normal;color:var(--yel)}
+.tit + .hand{font:700 1.6rem var(--hand);color:var(--ora);margin:4px 0 24px;transform:rotate(-2deg);display:inline-block}
+
+/* feito na hora */
+.hora{padding-block:70px 30px}
+.clipes{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 4px}
+@media (min-width:900px){.clipes{grid-template-columns:repeat(4,1fr);gap:20px}}
+.clipe{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#000}
+.clipe:nth-child(odd){transform:rotate(-1.5deg)}
+.clipe:nth-child(even){transform:rotate(1.5deg);margin-top:26px}
+.clipe b{position:absolute;left:10px;bottom:10px;font:700 1.35rem/1 var(--hand);background:var(--bg);color:var(--yel);padding:5px 11px 6px;border-radius:9px}
+
+/* combos: cartão dividido */
+.combos{padding-block:60px}
+.dividido{display:grid;border-radius:28px;overflow:hidden}
+.dividido .esq{background:var(--cream);color:var(--bg);padding:30px 26px}
+.dividido .dir{background:var(--ora);padding:26px 22px 30px}
+.dividido .esq .tit{color:var(--bg)}
+.dividido .esq .tit em{color:var(--ora)}
+.dividido .esq p{font:700 1.55rem/1.15 var(--hand);margin-top:12px;max-width:16ch}
+.dividido .esq svg{width:80px;height:70px;stroke:var(--bg);fill:none;stroke-width:2.4;stroke-linecap:round;margin-top:10px}
+@media (min-width:860px){.dividido{grid-template-columns:.8fr 1.2fr}.dividido .esq{padding:44px}.dividido .esq svg{transform:rotate(-90deg) translateY(-10px)}}
+.lista-combo{list-style:none;display:grid;gap:10px}
+.lista-combo li{background:var(--bg);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.lista-combo .n{font-weight:700;line-height:1.3}
+.lista-combo .v{font:400 1.45rem/1 var(--big);color:var(--yel);white-space:nowrap;text-align:right}
+.lista-combo .v small{display:block;font:500 .7rem var(--body);color:var(--muted);margin-bottom:3px}
+
+/* cardápio */
+.cardapio{padding-block:40px 20px}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.cats span{font:700 .85rem var(--body);text-transform:uppercase;letter-spacing:.05em;border:2px solid var(--line);border-radius:999px;padding:7px 14px;color:#d9d0c2}
+.cats span.on{background:var(--yel);border-color:var(--yel);color:var(--bg)}
+.sabores{list-style:none;display:grid;gap:0 34px}
+@media (min-width:860px){.sabores{grid-template-columns:1fr 1fr}}
+.sabores li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:15px 0;border-bottom:1px dashed #3a342e}
+.sabores .n{font:400 1.3rem/1.1 var(--big);text-transform:uppercase;letter-spacing:.02em}
+.sabores .d{grid-column:1;color:var(--muted);font-size:.93rem}
+.sabores .v{grid-row:1/span 2;grid-column:2;align-self:center;font:400 1.35rem var(--big);color:var(--yel)}
+.sabores li.casa .n::after{content:"da casa";font:700 1.05rem var(--hand);color:var(--ora);margin-left:8px;text-transform:none}
+.mais{margin-top:24px;background:var(--bg2);border:2px dashed var(--line);border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.mais p{font:700 1.45rem/1.15 var(--hand);color:var(--yel)}
+
+/* onde */
+.onde{padding-block:70px 80px}
+.onde .grade{display:grid;gap:18px}
+@media (min-width:860px){.onde .grade{grid-template-columns:1fr 1.3fr}}
+.card-info{background:var(--bg2);border:2px solid var(--line);border-radius:22px;padding:26px}
+.card-info dl{display:grid;gap:14px;margin-bottom:20px}
+.card-info dt{font:700 .75rem var(--body);text-transform:uppercase;letter-spacing:.1em;color:var(--ora)}
+.card-info dd{font-size:1.05rem}
+.onde iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:22px;filter:grayscale(.3) contrast(1.05)}
+
+footer{border-top:1px solid var(--line);padding:34px 0 110px;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:22px;align-items:center;justify-content:space-between}
+@media (min-width:900px){footer{padding-bottom:34px}}
+
+.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:40}
+.barra .btn{width:100%;padding:16px;font-size:1.05rem;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+@media (min-width:900px){.barra{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="La Casa da Pizza"><span class="la">LA CASA DA</span><span class="pz">PIZZA</span>
+      <svg viewBox="0 0 28 34" fill="none" stroke="#ffc928" stroke-width="2.2" stroke-linejoin="round"><path d="M2 3 Q14 -1 26 3 L14 32 Z"/><path d="M14 9 l1.6 3.3 3.6.5-2.6 2.5.6 3.6L14 17.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z" fill="#ffc928" stroke="none"/></svg></a>
+    <a class="btn btn-yel js-zap" href="#">Pedir agora</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="fundo" aria-hidden="true"><span>PIZZA</span><span>PIZZA</span><span>PIZZA</span></div>
+  <div class="wrap grade">
+    <div>
+      <a class="logo" href="#" aria-hidden="true" tabindex="-1"><span class="la">LA CASA DA</span><span class="pz">PIZZA</span>
+        <svg viewBox="0 0 28 34" fill="none" stroke="#ffc928" stroke-width="2.2" stroke-linejoin="round"><path d="M2 3 Q14 -1 26 3 L14 32 Z"/><path d="M14 9 l1.6 3.3 3.6.5-2.6 2.5.6 3.6L14 17.2l-3.2 1.7.6-3.6-2.6-2.5 3.6-.5Z" fill="#ffc928" stroke="none"/></svg></a>
+      <h1>Pizza de bairro com <em>queijo de verdade</em></h1>
+      <p class="sub">Tradicionais, premium, pãozinho e 4 estações, além de calzones, esfihas e pastéis. Tudo saindo quente aqui no Jereissati.</p>
+      <div class="acoes">
+        <a class="btn btn-yel js-zap" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5L9.6 7.6c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>Pedir no WhatsApp</a>
+        <a class="btn btn-line" href="#cardapio">Ver cardápio</a>
+      </div>
+      <div class="nota"><span class="estrelas">★★★★☆</span> 4,3 no Google <small>· 167 avaliações</small></div>
+    </div>
+    <div style="position:relative;justify-self:center">
+      <div class="tela"><video src="video/hero.mp4" autoplay muted loop playsinline preload="auto" aria-label="Pizzas da La Casa da Pizza"></video></div>
+      <div class="rabisco" aria-hidden="true">os melhores sabores você encontra aqui!
+        <svg viewBox="0 0 70 56"><path d="M4 50 C 20 30, 40 12, 62 6"/><path d="M50 4 L63 6 L57 17"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true"><div class="trilho">
+  <span>Abre às 18h</span><span>Entrega e retirada</span><span>Borda recheada</span><span>Combos com esfiha doce</span><span>Jereissati · Maracanaú</span>
+  <span>Abre às 18h</span><span>Entrega e retirada</span><span>Borda recheada</span><span>Combos com esfiha doce</span><span>Jereissati · Maracanaú</span>
+</div></div>
+
+<section class="hora wrap">
+  <h2 class="tit">Feito <em>na hora</em></h2>
+  <span class="hand">sem filtro, direto do nosso forno ↓</span>
+  <div class="clipes">
+    <div class="clipe"><video data-src="video/queijo.mp4" muted loop playsinline preload="none"></video><b>puxa-puxa</b></div>
+    <div class="clipe"><video data-src="video/frango.mp4" muted loop playsinline preload="none"></video><b>frango cremoso</b></div>
+    <div class="clipe"><video data-src="video/portuguesa.mp4" muted loop playsinline preload="none"></video><b>caprichada</b></div>
+    <div class="clipe"><video data-src="video/calzone.mp4" muted loop playsinline preload="none"></video><b>calzone</b></div>
+  </div>
+</section>
+
+<section class="combos wrap" id="combos">
+  <div class="dividido">
+    <div class="esq">
+      <h2 class="tit">Os <em>combos</em></h2>
+      <p>pizza + esfiha doce + refri, pra fechar a noite</p>
+      <svg viewBox="0 0 80 70" aria-hidden="true"><path d="M6 8 C 30 6, 60 20, 66 58"/><path d="M56 50 L66 60 L74 47"/></svg>
+    </div>
+    <div class="dir"><ul class="lista-combo" id="listaCombos"></ul></div>
+  </div>
+</section>
+
+<section class="cardapio wrap" id="cardapio">
+  <h2 class="tit">Card<em>á</em>pio</h2>
+  <span class="hand">pizzas tradicionais</span>
+  <div class="cats">
+    <span class="on">Tradicionais</span><span>Premium</span><span>Pãozinho</span><span>4 Estações</span><span>Calzones</span><span>Esfihas</span><span>Pastéis</span><span>Batata</span><span>Bebidas</span>
+  </div>
+  <ul class="sabores" id="listaSabores"></ul>
+  <div class="mais">
+    <p>Tem muito mais sabor! Pede o cardápio completo no WhatsApp.</p>
+    <a class="btn btn-yel js-zap" href="#">Chamar no WhatsApp</a>
+  </div>
+</section>
+
+<section class="onde wrap" id="onde">
+  <h2 class="tit">Onde <em>estamos</em></h2>
+  <span class="hand">vem buscar ou pede em casa</span>
+  <div class="grade">
+    <div class="card-info">
+      <dl>
+        <div><dt>Endereço</dt><dd>Av. Elian de Aguiar Mendes, 258<br>Jereissati, Setor E · Maracanaú – CE</dd></div>
+        <div><dt>Horário</dt><dd>Abre às 18h</dd></div>
+        <div><dt>WhatsApp</dt><dd>(85) 98817-2153</dd></div>
+        <div><dt>Atendimento</dt><dd>No local · Para viagem · Entrega</dd></div>
+      </dl>
+      <a class="btn btn-yel" href="https://www.google.com/maps/search/?api=1&query=La+Casa+da+Pizza+Av.+Elian+de+Aguiar+Mendes+258+Maracanau" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <iframe title="Mapa da La Casa da Pizza" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=Av.+Elian+de+Aguiar+Mendes,+258,+Jereissati,+Maracanau+-+CE&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="La Casa da Pizza"><span class="la">LA CASA DA</span><span class="pz">PIZZA</span></a>
+    <p>Av. Elian de Aguiar Mendes, 258 · Jereissati · Maracanaú – CE<br>Preços sujeitos a alteração.</p>
+  </div>
+</footer>
+
+<div class="barra"><a class="btn btn-yel js-zap" href="#">Pedir no WhatsApp</a></div>
+
+<script>
+const ZAP = "5585988172153";
+const zap = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent("Olá, La Casa da Pizza! Vi o site e quero fazer um pedido.");
+document.querySelectorAll(".js-zap").forEach(a => { a.href = zap; a.target = "_blank"; a.rel = "noopener"; });
+
+const real = v => v.toFixed(2).replace(".", ",");
+const COMBOS = [
+  ["Pizza Calabresa com Catupiry + 2 esfihas", 48],
+  ["Calabresa 3 queijos + 3 esfihas doces", 50],
+  ["Pizza carne do sol com cream cheese + 2 esfihas doces + refrigerante 1 L", 52, 1],
+  ["Pizza Matuto sem borda + esfiha doce", 52, 1],
+  ["Pizza pãozinho com borda de presunto", 52, 1],
+  ["Frango Premium + 2 esfihas doces + Guaraná", 55, 1],
+  ["Pizza Fraldinha com fritas + 1 esfiha doce", 61]
+];
+const SABORES = [
+  ["2 Queijos","Mussarela, Catupiry e azeitona",33],["3 Queijos","Cheddar, Catupiry e azeitona",34],
+  ["4 Queijos","Mussarela, Catupiry, cheddar e parmesão",35],["A moda da La Casa","Carne do sol, calabresa, frango, presunto, bacon e azeitona",37,1],
+  ["Bacon","Bacon, queijo e azeitona",33],["Bacon com Ovos","Bacon, ovos, cebola e azeitona",35],
+  ["Barão","Calabresa, bacon, Catupiry e azeitona",36],["Calabacon","Calabresa, bacon, cebola e azeitona",34],
+  ["Calabresa","Calabresa e cebola",32],["Calabresa Cremosa","Calabresa, requeijão cremoso, mussarela e azeitona",36],
+  ["Calacheddar","Calabresa ralada, cheddar e azeitona",35],["Calafrango","Calabresa, frango, cebola e azeitona",35],
+  ["Calamista","Calabresa, presunto, cebola, orégano e azeitona",32],["Camarão Cremoso","Camarão e requeijão",38],
+  ["Carne de Sol","Carne do sol desfiada, cebola e azeitona",35],["Carne do Sol Cremosa","Carne do sol e requeijão",37]
+];
+const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+document.getElementById("listaCombos").innerHTML = COMBOS.map(([n,v,ap]) =>
+  `<li><span class="n">${esc(n)}</span><span class="v">${ap?"<small>a partir de</small>":""}R$ ${real(v)}</span></li>`).join("");
+document.getElementById("listaSabores").innerHTML = SABORES.map(([n,d,v,c]) =>
+  `<li class="${c?"casa":""}"><span class="n">${esc(n)}</span><span class="d">${esc(d)}</span><span class="v">R$ ${v}</span></li>`).join("");
+
+// vídeos dos cards: carregam e tocam só quando aparecem na tela
+const io = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target;
+  if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => {}); }
+  else v.pause();
+}), {rootMargin: "120px"});
+document.querySelectorAll("video[data-src]").forEach(v => io.observe(v));
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) document.querySelectorAll("video[autoplay]").forEach(v => { v.removeAttribute("autoplay"); v.pause(); });
+</script>
+</body>
+</html>

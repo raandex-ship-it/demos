@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vip Pizza Maracanaú | Pizzaria e delivery no Cágado</title>
+<meta name="description" content="Vip Pizza Maracanaú: pizzas de 23 sabores, pastéis, sanduíches, porções e pratos. Delivery de 20 a 55 min, sem pedido mínimo. Peça online ou pelo WhatsApp.">
+<meta name="theme-color" content="#c4121b">
+<meta property="og:title" content="Vip Pizza Maracanaú">
+<meta property="og:description" content="Pizza, pastel, sanduíche e porções com entrega no Cágado e região. Abre às 17h30.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@400;600;800&family=Yellowtail&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Vip Pizza Maracanaú","servesCuisine":["Pizza","Lanches","Pastel"],
+"address":{"@type":"PostalAddress","streetAddress":"Rua 08, 1624","addressLocality":"Maracanaú","addressRegion":"CE","addressCountry":"BR","postalCode":""},
+"telephone":"+55 85 98780-7296","priceRange":"R$","image":"img/hero.webp",
+"sameAs":["https://www.instagram.com/vippizzamaracanau/"],
+"hasMenu":"https://pedido.brendi.com.br/vip-pizza","acceptsReservations":false}
+</script>
+<style>
+:root{
+  --red:#c4121b; --red-d:#8f0c13; --yel:#ffc21a; --orange:#f05a1e;
+  --cream:#fff6e6; --ink:#241612; --muted:#7a645a; --line:#f0dcc0;
+  --display:"Bowlby One",Impact,sans-serif; --body:Figtree,system-ui,sans-serif; --script:Yellowtail,cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{font:400 16px/1.5 var(--body);color:var(--ink);background:var(--cream)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* marca */
+.marca{display:inline-flex;flex-direction:column;align-items:flex-start;text-decoration:none}
+.marca span{display:block}
+.marca .vip{font:400 2rem/.9 var(--display);color:var(--yel);-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--red-d);letter-spacing:.02em}
+.marca .pz{font:400 1.05rem/1 var(--display);color:#fff;letter-spacing:.18em;margin-top:2px}
+.marca .dl{font:400 1.15rem/1 var(--script);color:var(--yel);margin:-2px 0 0 auto}
+
+/* topo */
+header{position:sticky;top:0;z-index:30;background:var(--red);box-shadow:0 2px 0 var(--red-d)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header .marca{flex-direction:row;align-items:baseline;gap:6px}
+header .marca .vip{font-size:1.7rem;text-shadow:2px 2px 0 var(--red-d)}
+header .marca .pz{font-size:1.05rem;letter-spacing:.08em;margin:0}
+header .marca .dl{font-size:1.1rem;margin:0 0 0 2px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:800 1rem var(--body);text-decoration:none;border:0;cursor:pointer;
+  padding:13px 22px;border-radius:999px;transition:transform .15s ease, box-shadow .15s ease}
+.btn:active{transform:translateY(2px)}
+.btn-yel{background:var(--yel);color:var(--ink);box-shadow:0 4px 0 #c98f00}
+.btn-yel:active{box-shadow:0 2px 0 #c98f00}
+.btn-zap{background:#fff;color:#128c4b;box-shadow:0 4px 0 #d9cbb3}
+.btn svg{width:20px;height:20px;flex:none}
+header .btn{padding:10px 18px;font-size:.92rem}
+
+/* hero */
+.hero{background:var(--orange);position:relative;overflow:hidden;color:#fff}
+.hero .foto{position:absolute;inset:0 0 auto 0;height:360px;background:url(img/hero.webp) center 35%/cover no-repeat;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}
+.hero .wrap{position:relative;display:flex;flex-direction:column;padding-top:300px;padding-bottom:40px}
+.hero .marca{align-self:flex-start}
+.hero .marca .vip{text-shadow:4px 4px 0 var(--red-d)}
+.hero .marca .vip{font-size:clamp(4rem,17vw,7.5rem)}
+.hero .marca .pz{font-size:clamp(1.6rem,6.4vw,2.9rem);letter-spacing:.16em}
+.hero .marca .dl{font-size:clamp(1.9rem,7vw,3rem)}
+.hero p.sub{font:600 1.12rem/1.4 var(--body);max-width:30ch;margin:18px 0 22px;text-shadow:0 1px 8px rgba(0,0,0,.25)}
+.acoes{display:flex;flex-wrap:wrap;gap:12px}
+@media (min-width:900px){
+  .hero .foto{inset:0 0 0 40%;height:auto;background-position:center;-webkit-mask:linear-gradient(to right,transparent,#000 22%);mask:linear-gradient(to right,transparent,#000 22%)}
+  .hero .wrap{min-height:600px;padding-top:80px;padding-bottom:80px;justify-content:center}
+}
+
+/* faixa info */
+.faixa{background:var(--yel);border-bottom:3px solid var(--ink)}
+.faixa ul{list-style:none;display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:center;padding:14px 20px;font:800 .95rem var(--body)}
+.faixa li{display:flex;align-items:center;gap:7px}
+.faixa li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* promo */
+.promo{padding:44px 0 10px}
+.promo .card{display:grid;grid-template-columns:1fr;background:var(--red);color:#fff;border-radius:26px;overflow:hidden;box-shadow:0 8px 0 var(--red-d)}
+.promo img{width:100%;height:220px;object-fit:cover}
+.promo .txt{padding:24px 24px 28px}
+.promo .tag{display:inline-block;background:var(--yel);color:var(--ink);font:800 .78rem var(--body);text-transform:uppercase;letter-spacing:.08em;padding:5px 11px;border-radius:6px}
+.promo h2{font:400 clamp(1.9rem,6vw,2.8rem)/1 var(--display);margin:12px 0 8px}
+.promo .preco{font:800 1.15rem var(--body)}
+.promo .preco b{font:400 2.3rem var(--display);color:var(--yel);white-space:nowrap}
+@media (min-width:760px){.promo .card{grid-template-columns:1.1fr 1fr}.promo img{height:100%;min-height:300px}.promo .txt{padding:40px;align-self:center}}
+
+/* cardápio */
+.titulo{font:400 clamp(2rem,6vw,3rem)/1 var(--display);color:var(--red);margin:56px 0 6px}
+.titulo + p{color:var(--muted);margin-bottom:18px}
+.abas{position:sticky;top:68px;z-index:20;background:var(--cream);border-bottom:2px solid var(--line)}
+.abas .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.abas .wrap::-webkit-scrollbar{display:none}
+.aba{flex:none;font:800 .92rem var(--body);background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer;text-decoration:none}
+.aba.ativa{background:var(--red);border-color:var(--red);color:#fff}
+
+.grupo{padding-top:34px}
+.grupo-topo{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.grupo-topo img{width:84px;height:84px;border-radius:20px;object-fit:cover;flex:none;box-shadow:0 4px 0 var(--line)}
+.grupo-topo h3{font:400 1.7rem/1 var(--display);color:var(--ink)}
+.grupo-topo p{color:var(--muted);font-size:.93rem;margin-top:4px}
+
+/* tabela de pizzas */
+.tam{display:grid;grid-template-columns:1fr repeat(3,62px);gap:4px;align-items:end;padding:0 14px 8px;font:800 .75rem var(--body);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;text-align:center}
+.tam span:first-child{text-align:left}
+.tam small{display:block;font-weight:600;text-transform:none;letter-spacing:0}
+.pizzas{list-style:none;background:#fff;border-radius:20px;border:2px solid var(--line);overflow:hidden}
+.pizzas li{display:grid;grid-template-columns:1fr repeat(3,62px);gap:4px;align-items:center;padding:13px 14px;border-top:1px solid var(--line)}
+.pizzas li:first-child{border-top:0}
+.pizzas .n{font:800 1.02rem var(--body)}
+.pizzas .n i{font-style:normal;color:var(--red);font-size:.8rem;margin-right:6px}
+.pizzas .d{display:block;color:var(--muted);font-size:.86rem;line-height:1.35;margin-top:2px}
+.pizzas .v{text-align:center;font:800 .98rem var(--body)}
+.pizzas .v:last-child{color:var(--red)}
+.pizzas li.fav{background:#fff3d1}
+.pizzas li.fav .n::after{content:"da casa";font:800 .66rem var(--body);text-transform:uppercase;background:var(--red);color:#fff;padding:2px 7px;border-radius:5px;margin-left:8px;vertical-align:2px}
+.bordas{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:.92rem}
+.bordas b{width:100%;font-weight:800}
+.bordas span{background:#fff;border:2px dashed var(--line);border-radius:10px;padding:6px 11px}
+
+/* lista padrão */
+.itens{list-style:none;display:grid;gap:10px}
+@media (min-width:760px){.itens{grid-template-columns:1fr 1fr}}
+.itens li{display:flex;justify-content:space-between;gap:14px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:13px 16px}
+.itens .n{font-weight:800}
+.itens .d{display:block;color:var(--muted);font-size:.86rem;line-height:1.35;margin-top:2px}
+.itens .v{font:800 1rem var(--body);color:var(--red);white-space:nowrap;align-self:center}
+.itens .v small{display:block;font-size:.68rem;color:var(--muted);font-weight:600;text-align:right}
+
+.pedir-faixa{margin:44px 0 0;background:var(--ink);color:#fff;border-radius:24px;padding:26px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.pedir-faixa p{font:400 1.45rem/1.1 var(--display)}
+.pedir-faixa p span{color:var(--yel)}
+
+/* como pedir */
+.passos{list-style:none;display:grid;gap:14px;counter-reset:p}
+@media (min-width:760px){.passos{grid-template-columns:repeat(3,1fr)}}
+.passos li{background:#fff;border-radius:20px;padding:22px;border:2px solid var(--line);counter-increment:p}
+.passos li::before{content:counter(p);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--yel);font:400 1.3rem var(--display);margin-bottom:12px;box-shadow:0 3px 0 #c98f00}
+.passos b{display:block;font-size:1.08rem;margin-bottom:4px}
+.passos span{color:var(--muted);font-size:.95rem}
+
+/* onde */
+.onde{display:grid;gap:18px;margin-bottom:60px}
+@media (min-width:860px){.onde{grid-template-columns:1fr 1.3fr}}
+.onde .info{background:var(--red);color:#fff;border-radius:22px;padding:26px}
+.onde .info h3{font:400 1.5rem var(--display);color:var(--yel);margin-bottom:12px}
+.onde .info p{margin-bottom:12px}
+.onde .info b{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:#ffd7a8}
+.onde iframe{width:100%;height:100%;min-height:300px;border:0;border-radius:22px}
+
+footer{background:var(--red-d);color:#ffd7a8;padding:34px 0 110px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer .ig{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.12)}
+footer .ig svg{width:22px;height:22px;fill:#fff}
+@media (min-width:900px){footer{padding-bottom:34px}}
+
+/* barra fixa no celular */
+.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:flex;gap:10px}
+.barra .btn{flex:1;justify-content:center;padding:15px 10px}
+.barra .btn-zap{flex:0 0 58px;padding:0;box-shadow:0 4px 0 #d9cbb3, 0 10px 24px rgba(0,0,0,.18)}
+.barra .btn-yel{box-shadow:0 4px 0 #c98f00, 0 10px 24px rgba(0,0,0,.18)}
+@media (min-width:900px){.barra{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="marca" href="#" aria-label="Vip Pizza Delivery"><span class="vip">VIP</span><span class="pz">PIZZA</span><span class="dl">Delivery</span></a>
+    <a class="btn btn-yel" href="https://pedido.brendi.com.br/vip-pizza" target="_blank" rel="noopener">Fazer pedido</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="foto" role="img" aria-label="Fatias de pizza"></div>
+  <div class="wrap">
+    <h1 class="marca" aria-label="Vip Pizza Delivery"><span class="vip">VIP</span><span class="pz">PIZZA</span><span class="dl">Delivery</span></h1>
+    <p class="sub">23 sabores de pizza, pastel, sanduíche e porção. Quentinho na sua casa no Cágado e região.</p>
+    <div class="acoes">
+      <a class="btn btn-yel" href="https://pedido.brendi.com.br/vip-pizza" target="_blank" rel="noopener">Fazer pedido agora</a>
+      <a class="btn btn-zap js-zap" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5L9.6 7.6c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<div class="faixa"><ul>
+  <li>Abre às 17h30</li><li>Entrega de 20 a 55 min</li><li>Sem pedido mínimo</li><li>Cágado · Maracanaú</li>
+</ul></div>
+
+<section class="promo wrap">
+  <div class="card">
+    <img src="img/pizza-tabua.webp" alt="Pizza de calabresa inteira" loading="lazy">
+    <div class="txt">
+      <span class="tag">Promoção</span>
+      <h2>Pizza + refri de&nbsp;1&nbsp;litro</h2>
+      <p class="preco">a partir de <b>R$ 39,90</b></p>
+      <p style="margin:14px 0 20px;opacity:.9">Escolha o sabor e já vai com o refrigerante gelado.</p>
+      <a class="btn btn-yel" href="https://pedido.brendi.com.br/vip-pizza" target="_blank" rel="noopener">Quero essa</a>
+    </div>
+  </div>
+</section>
+
+<section id="cardapio">
+  <div class="wrap">
+    <h2 class="titulo">Cardápio</h2>
+    <p>Pizza pequena (4 fatias), média (6) ou grande (8), com 1 ou 2 sabores.</p>
+  </div>
+  <nav class="abas" aria-label="Categorias do cardápio"><div class="wrap" id="abas"></div></nav>
+  <div class="wrap" id="grupos"></div>
+  <div class="wrap">
+    <div class="pedir-faixa">
+      <p>Bateu a fome? <span>Pede agora.</span></p>
+      <div class="acoes">
+        <a class="btn btn-yel" href="https://pedido.brendi.com.br/vip-pizza" target="_blank" rel="noopener">Fazer pedido</a>
+        <a class="btn btn-zap js-zap" href="#">Pedir pelo WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2 class="titulo">Como pedir</h2>
+  <p>Do jeito que for mais fácil pra você.</p>
+  <ol class="passos">
+    <li><b>Escolha no cardápio</b><span>Pizza inteira ou meio a meio, com ou sem borda recheada.</span></li>
+    <li><b>Peça online ou no WhatsApp</b><span>No pedido online você vê tudo com foto e paga do seu jeito.</span></li>
+    <li><b>Receba em casa</b><span>Entrega de 20 a 55 minutos, sem pedido mínimo.</span></li>
+  </ol>
+</section>
+
+<section class="wrap" id="onde">
+  <h2 class="titulo">Onde estamos</h2>
+  <p>Também dá pra retirar no balcão.</p>
+  <div class="onde">
+    <div class="info">
+      <h3>Vip Pizza Maracanaú</h3>
+      <p><b>Endereço</b>Rua 08, 1624 · Cágado, Maracanaú – CE</p>
+      <p><b>Horário</b>A partir das 17h30</p>
+      <p><b>WhatsApp</b>(85) 98780-7296</p>
+      <a class="btn btn-yel" href="https://www.google.com/maps/search/?api=1&query=Vip+Pizza+Rua+08+1624+Cagado+Maracanau" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <iframe title="Mapa da Vip Pizza" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=Rua+08,+1624,+Cagado,+Maracanau+-+CE&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="marca" href="#" aria-label="Vip Pizza Delivery"><span class="vip">VIP</span><span class="pz">PIZZA</span><span class="dl">Delivery</span></a>
+    <div>
+      <p>Rua 08, 1624 · Cágado, Maracanaú – CE</p>
+      <p style="opacity:.75;margin-top:4px">Imagens ilustrativas. Preços sujeitos a alteração.</p>
+    </div>
+    <a class="ig" href="https://www.instagram.com/vippizzamaracanau/" target="_blank" rel="noopener" aria-label="Instagram da Vip Pizza"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.9 8.2a6 6 0 0 0-1.6-4.3A6 6 0 0 0 16 2.3C14.3 2.2 9.7 2.2 8 2.3a6 6 0 0 0-4.3 1.6A6 6 0 0 0 2.1 8.2c-.1 1.7-.1 6.3 0 8a6 6 0 0 0 1.6 4.3A6 6 0 0 0 8 22.1c1.7.1 6.3.1 8 0a6 6 0 0 0 4.3-1.6 6 6 0 0 0 1.6-4.3c.1-1.7.1-6.3 0-8Zm-2.1 9.9a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.8-1.8c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></svg></a>
+  </div>
+</footer>
+
+<div class="barra">
+  <a class="btn btn-yel" href="https://pedido.brendi.com.br/vip-pizza" target="_blank" rel="noopener">Fazer pedido</a>
+  <a class="btn btn-zap js-zap" href="#" aria-label="Pedir pelo WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" style="width:26px;height:26px"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.4a.5.5 0 0 0 0-.5L9.6 7.6c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg></a>
+</div>
+
+<script>
+const ZAP = "5585987807296";
+const zapLink = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent("Olá, Vip Pizza! Vi o cardápio no site e quero fazer um pedido.");
+document.querySelectorAll(".js-zap").forEach(a => { a.href = zapLink; a.target = "_blank"; a.rel = "noopener"; });
+
+const real = v => v.toFixed(2).replace(".", ",");
+const PIZZAS = [
+  ["01","Mussarela","",22,30,37],["02","Mista","Presunto e mussarela",22,30,37],["03","Milho","",22,30,37],["04","Calabresa","",22,30,37],
+  ["06","Fortaleza","Atum, azeitona e cebola",26,32,40],["07","Mineira","Frango, presunto, cebola e azeitona",25,32,40],
+  ["08","Frango com Catupiry","",25,33,40],["09","Frango","Frango, cebola e milho",25,33,40],["10","Portuguesa","",25,33,40],
+  ["11","Quatro Queijos","Mussarela, parmesão, provolone, Catupiry e azeitona",28,36,44],["12","Cearense","Presunto, milho e ovos",25,33,40],
+  ["13","Calabacon","Calabresa, bacon e cebola",26,34,41],["14","Vip Pizza","Catupiry, carne do sol e calabresa",27,34,44,1],
+  ["15","Chocolate","",26,34,41],["16","Bolonhesa","Carne moída",25,34,41],["17","Carne do Sol com Cream Cheese","Carne do sol, cream cheese e milho",31,39,52],
+  ["18","Baiana","Catupiry, calabresa e azeitona",25,32,40],["19","Moda da Casa","Presunto, frango, calabresa, milho, azeitona e cebola",28,35,44],
+  ["20","Carne de Sol","Pimentão e cebola",26,32,41],["21","Paulista","Pimentão, milho, bacon e frango",27,33,41],
+  ["22","Calabresa com Cheddar","Azeitona",25,33,40],["23","Marguerita","Manjericão",21,30,37],["24","Camarão","Catupiry",31,40,50]
+];
+const GRUPOS = [
+  {id:"pasteis", nome:"Pastéis", sub:"Massa crocante e recheio de verdade.", img:"pastel", a:true, itens:[
+    ["Carne do sol com queijo","O favorito da casa",12],["Carne do sol com Catupiry","",13],["Mistão","Carne, frango, presunto, queijo, milho, ervilha e azeitona",13],
+    ["Carne","",11],["Queijo","",11],["Misto","",10],["Carne com queijo","",11],["Frango com queijo","",11],["Calabresa com queijo","",11],["Português","",12]]},
+  {id:"sanduiches", nome:"Sanduíches", sub:"No pão árabe, bem servido.", img:"sanduiche", itens:[
+    ["Big Vip","2 carnes, cheddar, ovo, milho e maionese",20.9],["X Tudo","",21.9],["X Carne do Sol","",17.9],["X Bacon","",16.9],["Bauru","",16.9],
+    ["Cheddar Cremoso","",15.9],["Framburguer","",15.9],["X Calabresa","",15.9],["Americano","",14.9],["X Burguer","",14.9],
+    ["X Egg","",14.9],["X Salada","",14.9],["Hambúrguer","",13.9],["Misto","",12.9]]},
+  {id:"combos", nome:"Combos", sub:"Pra dividir (ou não).", img:"pizza-laranja", itens:[
+    ["Combo Casal","2 baurus, 250 g de batata com calabresa e cheddar e refri 1 L",48.9],["Combo Galera","",58.9],["Combo Solteiro","",26.9]]},
+  {id:"porcoes", nome:"Porções", sub:"Pra beliscar com a turma.", img:"camarao", itens:[
+    ["Camarão ½ kg","",30.9],["Camarão 1 kg","",56.9],["Feijão verde à moda Vip","",37.9],["Feijão verde","",27],
+    ["Calabresa acebolada com fritas","",22.9],["Pastelzinho (12 un.)","Misto, carne com azeitona, queijo, carne do sol ou calabresa com queijo",23.9],
+    ["Bolinhas de carne do sol (12)","",18.9],["Bolinhas de queijo","",18.9],["Bolinha de peixe","",17.9],["Baião","",18.9],
+    ["Batata frita","",17.9],["Macaxeira","",17.9],["Purê","",18],["Arroz","",10],["Linguiça toscana","",6.9]]},
+  {id:"pratos", nome:"Pratos", sub:"Refeição completa, do jeito cearense.", img:"carne-do-sol", itens:[
+    ["Picanha completa","",85],["Filé mignon completo","",65],["Carne do sol completa","",60],["Maminha completa","",60],
+    ["Filé mignon com fritas","",52],["Picanha suína completa","",52],["Filé de frango completo","",42],["Carne do sol com fritas","",40],
+    ["Maminha com fritas","",40],["Maminha","",34],["Carne do sol 300 g","",33],["Filé de frango","",23]]},
+  {id:"esfihas", nome:"Esfihas", sub:"Abertas, assadas na hora.", img:"esfiha", itens:[
+    ["Carne","",6],["Queijo","",5.9],["Frango com Catupiry","",6],["Calabresa com queijo","",6.9],["Carne do sol","",6.9],["Chocolate","",6.9]]},
+  {id:"bebidas", nome:"Bebidas", sub:"Gelada pra acompanhar.", img:null, itens:[
+    ["Refrigerante 2 L","",15.9],["Refrigerante 1 L","",10.9],["Refrigerante lata","",6.9],["Suco de laranja natural","",9.9],["Vitamina 400 ml","",8]]}
+];
+
+const abas = document.getElementById("abas"), grupos = document.getElementById("grupos");
+const esc = s => s.replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+let html = `<div class="grupo" id="g-pizzas"><div class="grupo-topo"><img src="img/pizza-marguerita.webp" alt="" loading="lazy"><div><h3>Pizzas</h3><p>Todas com molho, tomate, mussarela e orégano.</p></div></div>
+<div class="tam" aria-hidden="true"><span>Sabor</span><span>P<small>4 fatias</small></span><span>M<small>6 fatias</small></span><span>G<small>8 fatias</small></span></div>
+<ul class="pizzas">` + PIZZAS.map(([n,nome,d,p,m,g,fav]) => `<li class="${fav?"fav":""}"><div><span class="n"><i>${n}</i>${esc(nome)}</span>${d?`<span class="d">${esc(d)}</span>`:""}</div><span class="v">${p}</span><span class="v">${m}</span><span class="v">${g}</span></li>`).join("") +
+`</ul><div class="bordas"><b>Borda recheada</b><span>Catupiry + R$ 8</span><span>Cheddar + R$ 8</span><span>Chocolate + R$ 13,90</span><span>Cream cheese + R$ 15,90</span></div></div>`;
+let tabs = `<a class="aba ativa" href="#g-pizzas" data-alvo="g-pizzas">Pizzas</a>`;
+for (const g of GRUPOS) {
+  tabs += `<a class="aba" href="#g-${g.id}" data-alvo="g-${g.id}">${g.nome}</a>`;
+  html += `<div class="grupo" id="g-${g.id}"><div class="grupo-topo">${g.img?`<img src="img/${g.img}.webp" alt="" loading="lazy">`:""}<div><h3>${g.nome}</h3><p>${g.sub}</p></div></div><ul class="itens">` +
+    g.itens.map(([nome,d,v]) => `<li><div><span class="n">${esc(nome)}</span>${d?`<span class="d">${esc(d)}</span>`:""}</div><span class="v">${g.a?"<small>a partir de</small>":""}R$ ${real(v)}</span></li>`).join("") + `</ul></div>`;
+}
+abas.innerHTML = tabs; grupos.innerHTML = html;
+
+// aba ativa conforme a rolagem
+const links = [...abas.querySelectorAll(".aba")];
+const obs = new IntersectionObserver(es => {
+  es.forEach(e => {
+    if (!e.isIntersecting) return;
+    links.forEach(l => l.classList.toggle("ativa", l.dataset.alvo === e.target.id));
+    const at = abas.querySelector(".ativa");
+    if (at) abas.scrollTo({left: at.offsetLeft - 20, behavior: "smooth"});
+  });
+}, {rootMargin: "-130px 0px -60% 0px"});
+document.querySelectorAll(".grupo").forEach(g => obs.observe(g));
+</script>
+</body>
+</html>
