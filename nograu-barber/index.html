@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No Grau Barber Club | Barbearia no Jereissati, Maracanaú</title>
+<meta name="description" content="No Grau Barber Club: degradê, corte na tesoura, barba na toalha quente, combos e prótese capilar no Jereissati, Maracanaú. Agende seu horário pelo site.">
+<meta name="theme-color" content="#0d0d0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;600;800&family=Oswald:wght@600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarberShop","name":"No Grau Barber Club","foundingDate":"2017",
+"address":{"@type":"PostalAddress","streetAddress":"Av. Narciso Pessoa de Araújo, 387 A - Jereissati, Setor A","addressLocality":"Maracanaú","addressRegion":"CE","postalCode":"61900-540","addressCountry":"BR"},
+"geo":{"@type":"GeoCoordinates","latitude":-3.87719786,"longitude":-38.61105256},
+"telephone":"+55 85 98581-3474","priceRange":"R$ 15–100",
+"openingHours":["Su 09:00-13:00","Tu-Th 09:00-13:00","Tu-Th 15:00-20:00","Fr 09:00-20:00","Sa 09:00-18:40"],
+"sameAs":["https://www.instagram.com/nograubarberclub/","https://booksy.com/pt-br/38937_nograubarberclub_barbearias_294309_maracanau"]}
+</script>
+<style>
+:root{
+  --ink:#0d0d0d; --ink2:#1a1a1a; --paper:#f1f0ec; --white:#fff; --lime:#b9db34; --lime-d:#8fae17;
+  --muted:#6f6e69; --line:#dcdad3;
+  --serif:"Instrument Serif",Georgia,serif; --body:Manrope,system-ui,sans-serif; --cond:Oswald,Impact,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip}
+body{font:400 16px/1.55 var(--body);color:var(--ink);background:var(--paper);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:20px}
+
+/* selo */
+.selo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.selo svg{width:46px;height:46px;flex:none}
+.selo b{font:600 1.05rem/1 var(--cond);letter-spacing:.08em;text-transform:uppercase}
+.selo small{display:block;font:600 .62rem var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--lime);margin-top:3px}
+
+header{position:sticky;top:0;z-index:30;background:var(--ink);color:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header nav{display:none;gap:28px;font-size:.92rem}
+header nav a{text-decoration:none;opacity:.8}
+header nav a:hover{opacity:1}
+@media (min-width:900px){header nav{display:flex}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:800 .95rem var(--body);text-decoration:none;padding:14px 24px;border-radius:2px;transition:transform .15s, background .15s}
+.btn:active{transform:scale(.98)}
+.btn-lime{background:var(--lime);color:var(--ink)}
+.btn-lime:hover{background:#c8e84a}
+.btn-ghost{border:1.5px solid currentColor}
+header .btn{padding:10px 16px;font-size:.88rem}
+
+/* hero */
+.hero{background:var(--ink);color:var(--white);position:relative;overflow:hidden}
+.hero .foto{position:relative;height:56vh;min-height:320px;max-height:520px}
+.hero .foto img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--ink),rgba(13,13,13,0) 45%)}
+.hero .txt{position:relative;padding:0 20px 44px;margin-top:-70px}
+.hero .since{font:600 .75rem var(--body);letter-spacing:.3em;text-transform:uppercase;color:var(--lime)}
+.hero h1{font:400 clamp(2.9rem,11vw,5.6rem)/.95 var(--serif);margin:10px 0 16px;letter-spacing:-.01em}
+.hero h1 i{color:var(--lime)}
+.hero p{color:#c9c7c0;max-width:36ch;margin-bottom:24px}
+.notas{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:.88rem;color:#c9c7c0}
+.notas b{font:400 1.7rem/1 var(--serif);color:var(--white);margin-right:6px}
+.notas span{display:flex;align-items:baseline}
+@media (min-width:900px){
+  .hero{display:grid;grid-template-columns:1fr 1.05fr;min-height:620px}
+  .hero .foto{order:2;height:auto;max-height:none}
+  .hero .foto::after{background:linear-gradient(to right,var(--ink),rgba(13,13,13,0) 35%)}
+  .hero .txt{margin:0;align-self:center;padding:60px 0 60px max(20px,calc((100vw - 1160px)/2 + 20px))}
+}
+
+.faixa{background:var(--lime);color:var(--ink)}
+.faixa ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;padding:12px 20px;font:800 .78rem var(--body);letter-spacing:.12em;text-transform:uppercase}
+
+/* títulos */
+.sec{padding-block:72px}
+.eyebrow{font:800 .72rem var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.tit{font:400 clamp(2.4rem,8vw,4rem)/1 var(--serif);margin:8px 0 28px}
+.tit i{color:var(--lime-d)}
+
+/* serviços */
+.cats{display:grid;gap:44px}
+@media (min-width:900px){.cats{grid-template-columns:1fr 1fr;gap:56px 64px}}
+.cat-topo{display:flex;align-items:end;gap:16px;margin-bottom:10px}
+.cat-topo img{width:96px;height:72px;object-fit:cover;flex:none}
+.cat-topo h3{font:400 1.9rem/1 var(--serif)}
+.servicos{list-style:none}
+.servicos li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.servicos .n{font-weight:800}
+.servicos .d{grid-column:1;color:var(--muted);font-size:.86rem;line-height:1.4}
+.servicos .v{grid-row:1/span 2;grid-column:2;text-align:right;font:400 1.35rem/1.1 var(--serif)}
+.servicos .v small{display:block;font:600 .72rem var(--body);color:var(--muted)}
+.servicos li[data-id]{cursor:pointer}
+.servicos li[data-id]:hover .n{text-decoration:underline;text-decoration-color:var(--lime);text-decoration-thickness:3px}
+
+/* agendamento */
+.agenda{background:var(--ink);color:var(--white)}
+.agenda .tit i{color:var(--lime)}
+.agenda .eyebrow{color:#8d8b85}
+.passos{display:grid;gap:30px}
+.passos>*{min-width:0}
+@media (min-width:980px){.passos{grid-template-columns:1.15fr .85fr;align-items:start}}
+.passo{border-top:1px solid #2e2e2e;padding:22px 0}
+.passo h3{display:flex;align-items:center;gap:12px;font:800 .8rem var(--body);letter-spacing:.2em;text-transform:uppercase;margin-bottom:14px;color:#c9c7c0}
+.passo h3 em{font:400 1.6rem/1 var(--serif);font-style:normal;color:var(--lime);letter-spacing:0}
+.opcoes{display:flex;flex-wrap:wrap;gap:8px}
+.op{border:1.5px solid #3a3a3a;padding:10px 14px;font-size:.9rem;text-align:left;transition:border-color .15s, background .15s}
+.op:hover{border-color:#777}
+.op[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.op small{display:block;font-size:.74rem;opacity:.7}
+.op:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+select.sel{width:100%;background:var(--ink2);color:var(--white);border:1.5px solid #3a3a3a;padding:14px;font:600 1rem var(--body);border-radius:0;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--lime) 50%),linear-gradient(135deg,var(--lime) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+.dias{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.dia{flex:none;width:64px;border:1.5px solid #3a3a3a;padding:8px 0;text-align:center}
+.dia span{display:block;font:800 .68rem var(--body);letter-spacing:.12em;text-transform:uppercase;opacity:.7}
+.dia b{display:block;font:400 1.7rem/1.1 var(--serif)}
+.dia[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.dia:disabled{opacity:.28;cursor:not-allowed}
+.horas{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:8px}
+.horas .op{text-align:center;padding:10px 0}
+.vazio{color:#8d8b85;font-size:.92rem}
+.campo{width:100%;background:var(--ink2);color:var(--white);border:1.5px solid #3a3a3a;padding:14px;font:500 1rem var(--body);border-radius:0}
+.campo:focus,select.sel:focus{outline:2px solid var(--lime);outline-offset:1px}
+.resumo{background:var(--white);color:var(--ink);padding:26px;position:sticky;top:90px}
+.resumo h3{font:400 2rem/1 var(--serif);margin-bottom:16px}
+.resumo dl{display:grid;grid-template-columns:auto 1fr;gap:9px 14px;font-size:.94rem;margin-bottom:18px}
+.resumo dt{color:var(--muted);font-weight:600}
+.resumo dd{font-weight:800}
+.resumo .total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:14px;margin-bottom:18px}
+.resumo .total b{font:400 2.2rem/1 var(--serif)}
+.resumo .btn{width:100%}
+.resumo .btn[aria-disabled="true"]{opacity:.35;pointer-events:none}
+.resumo .falta{font-size:.84rem;color:var(--muted);margin-top:10px;text-align:center}
+.resumo .booksy{display:block;text-align:center;margin-top:14px;font-size:.84rem;color:var(--muted)}
+
+/* prótese */
+.protese{display:grid;gap:0;background:var(--white)}
+.protese img{width:100%;height:100%;min-height:260px;object-fit:cover}
+.protese .txt{padding:36px 26px}
+@media (min-width:860px){.protese{grid-template-columns:1fr 1fr}.protese .txt{padding:56px}}
+.gratis{display:inline-block;background:var(--lime);font:800 .72rem var(--body);letter-spacing:.18em;text-transform:uppercase;padding:5px 10px;margin-bottom:14px}
+
+/* depoimentos */
+.depo{display:grid;gap:18px}
+@media (min-width:860px){.depo{grid-template-columns:repeat(3,1fr)}}
+.depo blockquote{border-left:3px solid var(--lime);padding:6px 0 6px 18px}
+.depo p{font:400 1.45rem/1.25 var(--serif)}
+.depo cite{display:block;font:600 .78rem var(--body);font-style:normal;color:var(--muted);margin-top:10px;letter-spacing:.06em}
+
+/* equipe + onde */
+.ambiente{position:relative;height:340px}
+.ambiente img{width:100%;height:100%;object-fit:cover}
+.equipe{display:flex;flex-wrap:wrap;gap:16px;margin-top:22px}
+.pessoa{display:flex;align-items:center;gap:12px}
+.pessoa i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--lime);font:400 1.3rem var(--serif);font-style:normal}
+.onde{display:grid;gap:24px}
+@media (min-width:900px){.onde{grid-template-columns:1fr 1fr}}
+.horario{width:100%;border-collapse:collapse;font-size:.95rem}
+.horario td{padding:9px 0;border-bottom:1px solid var(--line)}
+.horario td:last-child{text-align:right;font-weight:800}
+.horario tr.hoje td{color:var(--lime-d)}
+.onde iframe{width:100%;height:100%;min-height:320px;border:0;filter:grayscale(1) contrast(1.05)}
+
+footer{background:var(--ink);color:#9a988f;padding:36px 0 110px;font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer .ig{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid #3a3a3a}
+footer .ig svg{width:20px;height:20px;fill:var(--white)}
+@media (min-width:900px){footer{padding-bottom:36px}}
+
+.barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:40}
+.barra .btn{width:100%;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media (min-width:900px){.barra{display:none}}
+.barra.some{opacity:0;pointer-events:none;transition:opacity .2s}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="selo" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="49" fill="#b9db34"/>
+    <circle cx="50" cy="50" r="44" fill="none" stroke="#0d0d0d" stroke-width="2.5"/>
+    <circle cx="50" cy="50" r="27" fill="#0d0d0d"/>
+    <defs><path id="arcoTopo" d="M17 50 A33 33 0 0 1 83 50"/><path id="arcoBase" d="M14 50 A36 36 0 0 0 86 50"/></defs>
+    <text font-family="Oswald,Impact,sans-serif" font-weight="600" font-size="11" letter-spacing="2" fill="#0d0d0d"><textPath href="#arcoTopo" startOffset="50%" text-anchor="middle">BARBEARIA</textPath></text>
+    <text font-family="Oswald,Impact,sans-serif" font-weight="600" font-size="8.4" letter-spacing=".6" fill="#0d0d0d"><textPath href="#arcoBase" startOffset="50%" text-anchor="middle">NO GRAU BARBER CLUB</textPath></text>
+    <text x="50" y="49" text-anchor="middle" font-family="Oswald,Impact,sans-serif" font-weight="600" font-size="15" fill="#b9db34">NG</text>
+    <text x="50" y="61" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="5.5" letter-spacing="1" fill="#fff">2017</text>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="selo" href="#" aria-label="No Grau Barber Club"><svg><use href="#selo"/></svg><span><b>No Grau</b><small>Barber Club</small></span></a>
+    <nav><a href="#servicos">Serviços</a><a href="#protese">Prótese capilar</a><a href="#onde">Onde estamos</a></nav>
+    <a class="btn btn-lime" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="foto"><img src="img/hero.webp" alt="Barbeiro fazendo degradê" fetchpriority="high"></div>
+  <div class="txt">
+    <p class="since">Since 2017 · Jereissati</p>
+    <h1>do clássico às<br><i>novas tendências</i></h1>
+    <p>Degradê, corte na tesoura, barba na toalha quente e prótese capilar, num ambiente climatizado no coração do Jereissati.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn btn-lime" href="#agendar">Agendar meu horário</a>
+      <a class="btn btn-ghost" href="#servicos">Ver preços</a>
+    </div>
+    <div class="notas">
+      <span><b>5,0</b> 440 avaliações no Booksy</span>
+      <span><b>4,9</b> 56 avaliações no Google</span>
+    </div>
+  </div>
+</section>
+
+<div class="faixa"><ul><li>Ambiente climatizado</li><li>Wi-Fi</li><li>Cartão de crédito</li><li>Prótese capilar</li></ul></div>
+
+<section class="sec wrap" id="servicos">
+  <p class="eyebrow">Serviços e preços</p>
+  <h2 class="tit">Escolha o seu <i>corte</i></h2>
+  <div class="cats" id="cats"></div>
+  <p style="margin-top:26px;color:var(--muted);font-size:.9rem">Toque em um serviço para já levar ele para o agendamento.</p>
+</section>
+
+<section class="agenda sec" id="agendar">
+  <div class="wrap">
+    <p class="eyebrow">Agendamento</p>
+    <h2 class="tit">Marque em <i>1 minuto</i></h2>
+    <div class="passos">
+      <div>
+        <div class="passo">
+          <h3><em>1</em>Serviço</h3>
+          <select class="sel" id="selServico" aria-label="Serviço"></select>
+        </div>
+        <div class="passo">
+          <h3><em>2</em>Quer adicionar?</h3>
+          <div class="opcoes" id="extras"></div>
+        </div>
+        <div class="passo">
+          <h3><em>3</em>Profissional</h3>
+          <div class="opcoes" id="profs"></div>
+        </div>
+        <div class="passo">
+          <h3><em>4</em>Dia</h3>
+          <div class="dias" id="dias"></div>
+        </div>
+        <div class="passo">
+          <h3><em>5</em>Horário</h3>
+          <div class="horas" id="horas"><p class="vazio">Escolha o dia primeiro.</p></div>
+        </div>
+        <div class="passo">
+          <h3><em>6</em>Seu nome</h3>
+          <input class="campo" id="nome" placeholder="Como podemos te chamar?" autocomplete="given-name">
+        </div>
+      </div>
+      <aside class="resumo" aria-live="polite">
+        <h3>Seu horário</h3>
+        <dl id="resumo"></dl>
+        <div class="total"><span>Total</span><b id="total">R$ 0</b></div>
+        <a class="btn btn-lime" id="confirmar" href="#" target="_blank" rel="noopener" aria-disabled="true">Confirmar no WhatsApp</a>
+        <p class="falta" id="falta"></p>
+        <a class="booksy" href="https://booksy.com/pt-br/38937_nograubarberclub_barbearias_294309_maracanau" target="_blank" rel="noopener">Prefere o Booksy? Agende por lá →</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" id="protese">
+  <div class="protese">
+    <img src="img/ferramentas.webp" alt="Ferramentas de barbeiro" loading="lazy">
+    <div class="txt">
+      <span class="gratis">Avaliação grátis</span>
+      <h2 class="tit" style="margin-bottom:14px">Prótese <i>capilar</i></h2>
+      <p style="color:var(--muted);margin-bottom:22px">Uma conversa de 15 minutos para ver a cor do seu cabelo, qual prótese combina com você e tirar todas as dúvidas. Sem compromisso.</p>
+      <a class="btn btn-lime" href="#agendar" data-servico="avaliacao">Agendar avaliação grátis</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec wrap" style="padding-top:0">
+  <p class="eyebrow">Quem já veio</p>
+  <h2 class="tit">O que dizem no <i>Google</i></h2>
+  <div class="depo">
+    <blockquote><p>“Barbearia referência na cidade de Maracanaú, indico para novos clientes.”</p><cite>Avaliação no Google</cite></blockquote>
+    <blockquote><p>“Top ambiente climatizado, profissional renomado e atendimento top.”</p><cite>Avaliação no Google</cite></blockquote>
+    <blockquote><p>“Atendimento excelente, serviço de alta qualidade, agendamento super eficiente.”</p><cite>Avaliação no Google</cite></blockquote>
+  </div>
+</section>
+
+<div class="ambiente"><img src="img/ambiente.webp" alt="Ambiente de barbearia" loading="lazy"></div>
+
+<section class="sec wrap" id="onde">
+  <div class="onde">
+    <div>
+      <p class="eyebrow">Onde estamos</p>
+      <h2 class="tit">Jereissati, <i>Maracanaú</i></h2>
+      <p style="margin-bottom:6px"><b>Av. Narciso Pessoa de Araújo, 387 A</b><br>Jereissati, Setor A · Maracanaú – CE · 61900-540</p>
+      <p style="margin-bottom:22px">WhatsApp <b>(85) 98581-3474</b></p>
+      <table class="horario" id="horario"></table>
+      <div class="equipe">
+        <div class="pessoa"><i>L</i><div><b>Lucas Costa</b><br><small style="color:var(--muted)">Barbeiro</small></div></div>
+        <div class="pessoa"><i>M</i><div><b>Mardonia Domingos</b><br><small style="color:var(--muted)">Barbeira</small></div></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px">
+        <a class="btn btn-lime" href="#agendar">Agendar</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=-3.87719786,-38.61105256" target="_blank" rel="noopener">Como chegar</a>
+      </div>
+    </div>
+    <iframe title="Mapa da No Grau Barber Club" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+      src="https://www.google.com/maps?q=-3.87719786,-38.61105256&z=17&output=embed"></iframe>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="selo" href="#" aria-label="No Grau Barber Club" style="color:#fff"><svg><use href="#selo"/></svg><span><b>No Grau</b><small>Barber Club</small></span></a>
+    <p>Av. Narciso Pessoa de Araújo, 387 A · Jereissati · Maracanaú – CE<br>Imagens ilustrativas. Preços sujeitos a alteração.</p>
+    <a class="ig" href="https://www.instagram.com/nograubarberclub/" target="_blank" rel="noopener" aria-label="Instagram da No Grau"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4Zm0 7.7a3 3 0 1 1 0-6 3 3 0 0 1 0 6Zm6-7.9a1.1 1.1 0 1 1-2.2 0 1.1 1.1 0 0 1 2.2 0ZM21.9 8.2a6 6 0 0 0-1.6-4.3A6 6 0 0 0 16 2.3C14.3 2.2 9.7 2.2 8 2.3a6 6 0 0 0-4.3 1.6A6 6 0 0 0 2.1 8.2c-.1 1.7-.1 6.3 0 8a6 6 0 0 0 1.6 4.3A6 6 0 0 0 8 22.1c1.7.1 6.3.1 8 0a6 6 0 0 0 4.3-1.6 6 6 0 0 0 1.6-4.3c.1-1.7.1-6.3 0-8Zm-2.1 9.9a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.4.4-5.9.4s-4.6.1-5.9-.4a3.3 3.3 0 0 1-1.8-1.8c-.5-1.3-.4-4.4-.4-5.9s-.1-4.6.4-5.9a3.3 3.3 0 0 1 1.8-1.8c1.3-.5 4.4-.4 5.9-.4s4.6-.1 5.9.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.4.4 5.9s.1 4.6-.4 5.9Z"/></svg></a>
+  </div>
+</footer>
+
+<div class="barra" id="barra"><a class="btn btn-lime" href="#agendar">Agendar meu horário</a></div>
+
+<script>
+const ZAP = "5585985813474";
+// [id, nome, descrição, preço, minutos, "a partir de"]
+const CATS = [
+  {nome:"Cortes", img:"corte", itens:[
+    ["degrade","Degradê, militar ou disfarce","Navalhado ou no zero da máquina, você escolhe",40,40],
+    ["oldmoney-sobr","Degradê, Old Money e sobrancelha","",55,50],
+    ["tesoura","Corte só na tesoura","Clássico, Old Money",40,40],
+    ["social","Social máquina e tesoura","Pente na lateral e tesoura em cima",35,30],
+    ["infantil","Corte infantil","",45,40]]},
+  {nome:"Barba", img:"barba", itens:[
+    ["barba","Barba","Design ou zerada na navalha, esfoliante e loção pós-barba",25,30],
+    ["barba-toalha","Barba na toalha quente","Navalha mais suave, esfoliação e balm",30,30]]},
+  {nome:"Cabelo e barba", img:"combo", itens:[
+    ["degrade-toalha","Degradê e barba na toalha quente","Degradê em três tons, barba na toalha quente e esfoliante",70,70],
+    ["degrade-barba","Degradê, militar e barba","Com esfoliante e controle de oleosidade",65,70],
+    ["oldmoney-barba","Old Money na tesoura + barba","Técnicas na tesoura e skincare",65,70],
+    ["social-barba","Social máquina e tesoura + barba","",60,60]]},
+  {nome:"Combos", img:"ferramentas", itens:[
+    ["combo-nograu","Combo No Grau","Corte, barba na toalha quente, hidratação, sobrancelha e penteado",99.9,85],
+    ["combo-higien","Corte, barba, sobrancelha e higienização","Com penteado finalizado",85,70],
+    ["combo-corte-sobr","Corte, sobrancelha e higienização","",65,55],
+    ["combo-facial","Máscara negra, degermação e hidratação","",50,70]]},
+  {nome:"Cuidados e química", img:null, itens:[
+    ["selagem","Selagem","Tira o aspecto ondulado; valor depende do tamanho do cabelo",90,60,1],
+    ["hidratacao","Hidratação capilar","",30,25],
+    ["degermacao","Degermação capilar","Limpeza do couro cabeludo e hidratação",30,25],
+    ["limpeza","Limpeza facial","Esfoliante e máscara black",20,20]]},
+  {nome:"Prótese capilar", img:null, itens:[
+    ["avaliacao","Avaliação de prótese capilar","Cor, modelo e tira-dúvidas",0,15]]}
+];
+const EXTRAS = [["Sobrancelha",15],["Pigmentação",15],["Pezinho/perfil",15],["Lavagem e penteado",20],["Risquinho",5]];
+const PROFS = ["Tanto faz","Lucas Costa","Mardonia Domingos"];
+// 0=domingo ... 6=sábado; faixas em minutos
+const HORARIO = {0:[[540,780]],1:[],2:[[540,780],[900,1200]],3:[[540,780],[900,1200]],4:[[540,780],[900,1200]],5:[[540,1200]],6:[[540,1120]]};
+const DIAS_N = ["dom","seg","ter","qua","qui","sex","sáb"], DIAS_L = ["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+
+const real = v => v === 0 ? "Grátis" : "R$ " + v.toFixed(2).replace(".", ",");
+const hm = m => String(Math.floor(m/60)).padStart(2,"0") + ":" + String(m%60).padStart(2,"0");
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const SERV = {}; CATS.forEach(c => c.itens.forEach(i => SERV[i[0]] = i));
+
+// lista de serviços
+document.getElementById("cats").innerHTML = CATS.map(c => `<div><div class="cat-topo">${c.img?`<img src="img/${c.img}.webp" alt="" loading="lazy">`:""}<h3>${c.nome}</h3></div><ul class="servicos">` +
+  c.itens.map(([id,n,d,v,min,ap]) => `<li data-id="${id}"><span class="n">${esc(n)}</span><span class="d">${d?esc(d)+" · ":""}${min} min</span><span class="v">${ap?"<small>a partir de</small>":""}${real(v)}</span></li>`).join("") + `</ul></div>`).join("");
+
+// estado
+const st = {servico:"degrade-toalha", extras:new Set(), prof:"Tanto faz", dia:null, hora:null};
+const sel = document.getElementById("selServico");
+sel.innerHTML = CATS.map(c => `<optgroup label="${c.nome}">` + c.itens.map(([id,n,,v]) => `<option value="${id}">${esc(n)} · ${real(v)}</option>`).join("") + `</optgroup>`).join("");
+sel.value = st.servico;
+sel.onchange = () => { st.servico = sel.value; st.hora = null; render(); };
+
+const btn = (txt, sub, on, attrs="") => `<button type="button" class="op" aria-pressed="${on}" ${attrs}>${txt}${sub?`<small>${sub}</small>`:""}</button>`;
+function renderExtras(){
+  const ex = document.getElementById("extras");
+  ex.innerHTML = EXTRAS.map(([n,v]) => btn(n, "+ " + real(v) + (n==="Risquinho"?"+":""), st.extras.has(n), `data-ex="${n}"`)).join("");
+  ex.querySelectorAll("[data-ex]").forEach(b => b.onclick = () => { const n=b.dataset.ex; st.extras.has(n)?st.extras.delete(n):st.extras.add(n); st.hora=null; render(); });
+}
+function renderProfs(){
+  const p = document.getElementById("profs");
+  p.innerHTML = PROFS.map(n => btn(n, "", st.prof===n, `data-p="${n}"`)).join("");
+  p.querySelectorAll("[data-p]").forEach(b => b.onclick = () => { st.prof=b.dataset.p; render(); });
+}
+const hoje = new Date(); hoje.setHours(0,0,0,0);
+const proximos = Array.from({length:14}, (_,i) => { const d=new Date(hoje); d.setDate(d.getDate()+i); return d; });
+function renderDias(){
+  const el = document.getElementById("dias");
+  el.innerHTML = proximos.map((d,i) => `<button type="button" class="dia" data-i="${i}" aria-pressed="${st.dia===i}" ${HORARIO[d.getDay()].length&&slots(i).length?"":"disabled"}><span>${i===0?"hoje":DIAS_N[d.getDay()]}</span><b>${d.getDate()}</b></button>`).join("");
+  el.querySelectorAll(".dia").forEach(b => b.onclick = () => { st.dia=+b.dataset.i; st.hora=null; render(); });
+}
+function duracao(){ return (SERV[st.servico]?.[4]||30) + [...st.extras].reduce((s,n)=>s+(n==="Risquinho"?10:n==="Lavagem e penteado"?10:n==="Pezinho/perfil"?5:15),0); }
+function slots(i){
+  const d = proximos[i], dur = duracao(), out = [];
+  const agora = new Date(), minAgora = (i===0) ? agora.getHours()*60 + agora.getMinutes() + 30 : 0;
+  for (const [a,b] of HORARIO[d.getDay()]) for (let m=a; m+dur<=b; m+=30) if (m>=minAgora) out.push(m);
+  return out;
+}
+function renderHoras(){
+  const el = document.getElementById("horas");
+  if (st.dia===null) { el.innerHTML = `<p class="vazio">Escolha o dia primeiro.</p>`; return; }
+  const s = slots(st.dia);
+  if (!s.length) { el.innerHTML = `<p class="vazio">Sem horários nesse dia. Escolha outro.</p>`; return; }
+  el.innerHTML = s.map(m => btn(hm(m), "", st.hora===m, `data-h="${m}"`)).join("");
+  el.querySelectorAll("[data-h]").forEach(b => b.onclick = () => { st.hora=+b.dataset.h; render(); });
+}
+const nome = document.getElementById("nome");
+nome.oninput = () => renderResumo();
+function renderResumo(){
+  const s = SERV[st.servico], ex=[...st.extras];
+  const total = s[3] + ex.reduce((t,n)=>t+EXTRAS.find(e=>e[0]===n)[1],0);
+  const d = st.dia!==null ? proximos[st.dia] : null;
+  const dataTxt = d ? `${DIAS_L[d.getDay()]}, ${String(d.getDate()).padStart(2,"0")}/${String(d.getMonth()+1).padStart(2,"0")}` : "—";
+  document.getElementById("resumo").innerHTML =
+    `<dt>Serviço</dt><dd>${esc(s[1])}</dd>` + (ex.length?`<dt>Extras</dt><dd>${esc(ex.join(", "))}</dd>`:"") +
+    `<dt>Com</dt><dd>${esc(st.prof)}</dd><dt>Dia</dt><dd>${dataTxt}</dd><dt>Horário</dt><dd>${st.hora!==null?hm(st.hora):"—"}</dd><dt>Duração</dt><dd>~${duracao()} min</dd>`;
+  document.getElementById("total").textContent = total===0 ? "Grátis" : real(total) + (s[5]||st.extras.has("Risquinho")?"+":"");
+  const falta = [];
+  if (st.dia===null) falta.push("o dia"); if (st.hora===null) falta.push("o horário"); if (!nome.value.trim()) falta.push("seu nome");
+  const ok = !falta.length, a = document.getElementById("confirmar");
+  a.setAttribute("aria-disabled", String(!ok));
+  document.getElementById("falta").textContent = ok ? "A barbearia confirma o horário pelo WhatsApp." : "Falta escolher " + falta.join(", ").replace(/, ([^,]*)$/, " e $1") + ".";
+  if (ok) {
+    const msg = `Olá, No Grau! Quero agendar um horário:\n\n✂️ *${s[1]}*${ex.length?`\n➕ ${ex.join(", ")}`:""}\n💈 Profissional: ${st.prof}\n📅 ${dataTxt}\n⏰ ${hm(st.hora)}\n💰 Total: ${document.getElementById("total").textContent}\n\n👤 Nome: ${nome.value.trim()}`;
+    a.href = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(msg);
+  } else a.href = "#";
+}
+function render(){ sel.value = st.servico; renderExtras(); renderProfs(); renderDias(); renderHoras(); renderResumo(); }
+render();
+
+// tocar num serviço da lista leva para o agendamento
+document.querySelectorAll(".servicos li[data-id], [data-servico]").forEach(el => el.addEventListener("click", e => {
+  st.servico = el.dataset.id || el.dataset.servico; st.hora = null; render();
+  if (el.tagName === "LI") document.getElementById("agendar").scrollIntoView({behavior:"smooth"});
+}));
+
+// tabela de horário
+const ord = [2,3,4,5,6,0,1];
+document.getElementById("horario").innerHTML = ord.map(d => `<tr class="${d===new Date().getDay()?"hoje":""}"><td>${DIAS_L[d][0].toUpperCase()+DIAS_L[d].slice(1)}</td><td>${HORARIO[d].length?HORARIO[d].map(([a,b])=>hm(a)+"–"+hm(b)).join(" · "):"Fechado"}</td></tr>`).join("");
+
+// esconde a barra fixa quando o agendamento está na tela
+const barra = document.getElementById("barra");
+new IntersectionObserver(([e]) => barra.classList.toggle("some", e.isIntersecting), {threshold:.05}).observe(document.getElementById("agendar"));
+</script>
+</body>
+</html>
